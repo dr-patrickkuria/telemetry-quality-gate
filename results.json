@@ -1,0 +1,13 @@
+{
+  "batches_per_fault": 100,
+  "caught": {
+    "missing": 0.91,
+    "late": 0.95,
+    "duplicate": 1.0,
+    "range": 1.0,
+    "units": 0.6
+  },
+  "overall": 0.892,
+  "false_alarms": 0,
+  "clean_batches": 200
+}
